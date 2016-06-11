@@ -12,7 +12,7 @@ Type in the access code to tell the site you're not a robot.  Click convert to.
 and add a line that looks like
 
 ```
-&.SOMENAME { background-image: url(data:image/svg+xml;base64,<your encoded string here>;) }
+&.SOMENAME { background-image: url(data:image/svg+xml;base64,<your encoded string here>); }
 ```
 
 Congrats you have an encoded icon! 
