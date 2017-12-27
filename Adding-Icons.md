@@ -1,4 +1,4 @@
-### This is a brief guide to finding and adding your own icons to the footer section of jekyll-now. 
+![](https://drive.google.com/file/d/1uXJYNfwVz_yo8w9O14-v6eRA1WYYVS_D/view?usp=sharing)### This is a brief guide to finding and adding your own icons to the footer section of jekyll-now. 
 
 1. Find the icon you want. I suggest going to [here](https://github.com/neilorangepeel/Free-Social-Icons/tree/master/Flat/SVG) to find ones that fit in the same set as the others.
 1. Copy the raw XML text that makes up the SVG icon and save it somewhere, you'll need this in the next step.  
