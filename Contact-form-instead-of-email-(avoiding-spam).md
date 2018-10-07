@@ -1,4 +1,4 @@
-You might keep your email private to avoid spam while providing a contact form to get in touch with you.
+You might keep your email address private to avoid spam while providing a contact form to get in touch with you.
 
 Since Jekyll serves static pages, an external service is required for the contact form.
 
